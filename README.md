@@ -52,6 +52,7 @@ Los datos se descargan en tiempo de construcción y se versionan: la web no depe
 
 Web informativa **no oficial**. La fuente vinculante es la norma publicada en el BOIB o el BOE y la cartografía oficial de IDEIB. Comprueba siempre la normativa vigente antes de faenar.
 
+Se procura una actualización contínua de la misma con revisión mensual de la legislación vigente.
 ---
 
 Para trabajar sobre el proyecto, lee [CLAUDE.md](CLAUDE.md): recoge las reglas de datos, el modelo de reglas y las decisiones que no deben deshacerse sin motivo.
