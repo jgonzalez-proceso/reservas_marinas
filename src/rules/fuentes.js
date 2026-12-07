@@ -66,6 +66,14 @@ export const FUENTES = {
       'BOIB núm. 86, de 5 de juliol de 2025. Art. 2 (prohibicions generals), art. 4 (pesca recreativa i marisqueig), art. 5 (activitats subaquàtiques), arts. 7, 8 i 9 (zones d’alta protecció del Toro, les Malgrats i el Sec), disposició transitòria única (badia de Santa Ponça), disposició derogatòria única (deroga els arts. 1 a 10 i els annexos del Decret 38/2022) i annexos 3 i 4 (busseig col·lectiu)',
     consultada: '2026-08-16',
   },
+  'boib-decreto-30-2026': {
+    titulo:
+      'Decreto 30/2026, de 28 de agosto, por el que se regulan las cofradías de pescadores y sus federaciones en las Islas Baleares y se modifican los Decretos 55/2022, de 19 de diciembre, 14/2014, de 14 de marzo y 26/2025, de 4 de julio',
+    url: 'https://www.caib.es/eboibfront/eli/es-ib/d/2026/09/01/30/dof/spa/pdf',
+    referencia:
+      'BOIB núm. 109, de 1 de septiembre de 2026; en vigor el día siguiente. Disposición final tercera: nueva redacción del apartado 2 del anexo 3 del Decreto 26/2025 (buceo colectivo en el Toro). Mantiene los máximos de 12 submarinistas por punto y visita y de 48 a la vez en el entorno inmediato del islote (boyas 3 a 6), remite a una orden el número de inmersiones y de turnos y permite que un centro que ocupe dos boyas de un mismo turno embarque y desembarque en cualquiera de las dos, hasta 24 personas',
+    consultada: '2026-12-07',
+  },
   'caib-regulacion-dragonera': {
     titulo: 'Regulación de actividades — Reserva Marina de sa Dragonera',
     url: 'https://www.caib.es/sites/reservesmarines/es/regulacian_de_actividades/',
@@ -324,8 +332,8 @@ export const FUENTES = {
       'Resolución del director general de Pesca de 4 de diciembre de 2023 por la que se establece una zona de veda para la pesca recreativa en la Reserva Marina de los Freus de Ibiza y Formentera',
     url: 'https://www.caib.es/eboibfront/pdf/es/2023/166/1150935',
     referencia:
-      'BOIB núm. 166, de 7 de diciembre de 2023. Veda de tres años para la pesca recreativa desde tierra o desde embarcación',
-    consultada: '2026-08-15',
+      'BOIB núm. 166, de 7 de diciembre de 2023. Veda de tres años para la pesca recreativa desde tierra o desde embarcación (resuelve 1): el plazo termina en diciembre de 2026. Sustituye a la de 9 de diciembre de 2020. Revisado el BOIB hasta el núm. 156, de 5 de diciembre de 2026, sin que se hubiera publicado la renovación',
+    consultada: '2026-12-07',
   },
   'boib-resolucion-2026-estany-des-peix': {
     titulo:

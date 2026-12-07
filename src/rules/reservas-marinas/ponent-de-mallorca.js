@@ -45,6 +45,16 @@ const NORMA_26_2025 = {
   tipo: 'creacion',
 };
 
+// Su disposición final tercera reescribe el apartado 2 del anexo 3 del Decret
+// 26/2025: solo el buceo colectivo del Toro. El anexo 4 (les Malgrats) no cambia.
+const NORMA_30_2026 = {
+  titulo:
+    'Decreto 30/2026, de 28 de agosto, por el que se regulan las cofradías de pescadores y sus federaciones en las Islas Baleares y se modifican los Decretos 55/2022, 14/2014 y 26/2025 (disposición final tercera: anexo 3 del Decret 26/2025)',
+  fecha: '2026-08-28',
+  url: 'https://www.caib.es/eboibfront/eli/es-ib/d/2026/09/01/30/dof/spa/pdf',
+  tipo: 'modificacion',
+};
+
 // Derogado en todo su articulado (arts. 1 a 10 y anexos) por la disposición
 // derogatoria única del Decret 26/2025. Se conserva como antecedente de las
 // zonas especiales de buceo, que IDEIB sigue publicando bajo esta norma.
@@ -423,8 +433,8 @@ export default [
     nombreCorto: 'Zona especial de buceo de l’Illa del Toro',
     resumen:
       'Perímetro marino de l’Illa del Toro, entre el Clot des Moro y la cala de s’Art. Prohibida toda clase de pesca marítima y de extracción, con la excepción del muestreo científico y de artes menores profesionales concretas. El buceo colectivo está limitado a puntos, visitas y número de submarinistas.',
-    normas: [NORMA_26_2025, NORMA_38_2022],
-    ultimaRevision: '2026-08-15',
+    normas: [NORMA_26_2025, NORMA_30_2026, NORMA_38_2022],
+    ultimaRevision: '2026-12-07',
     actividades: {
       pescaDesdeCosta: {
         status: 'prohibited',
@@ -455,12 +465,13 @@ export default [
           'Prohibido el buceo recreativo en el sector noroeste de la zona, entre el Clot des Moro y els Pans (anexo 3.3 del Decret 26/2025).',
           'Buceo colectivo con escafandra: solo en los 6 puntos balizados que fija el anexo 3 del Decret 26/2025.',
           'Máximo 12 submarinistas por punto y visita, y nunca más de 48 personas buceando a la vez en el entorno inmediato del islote (boyas 3, 4, 5 y 6).',
+          'Un centro de buceo que ocupe dos boyas en un mismo turno puede embarcar y desembarcar a sus submarinistas en cualquiera de las dos, hasta un máximo de 24 personas (anexo 3.2, en la redacción del Decreto 30/2026).',
           'El número de inmersiones diarias y de turnos se fijará por orden del consejero de Agricultura, Pesca y Medio Natural.',
           SIN_INMERSIONES_NOCTURNAS,
           'Las inmersiones colectivas deben comunicarse en un plazo máximo de tres meses (art. 5.1).',
         ],
         permit: PERMISO_BUCEO,
-        sources: ['boib-decret-26-2025', 'caib-regulacion-ponent', 'tramite-autorizacion-buceo'],
+        sources: ['boib-decret-26-2025', 'boib-decreto-30-2026', 'caib-regulacion-ponent', 'tramite-autorizacion-buceo'],
       },
     },
   },

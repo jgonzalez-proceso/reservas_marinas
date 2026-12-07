@@ -52,6 +52,21 @@ const NORMA_ESTANY = {
   tipo: 'modificacion',
 };
 
+// La Resolución de 4 de diciembre de 2023 veda la zona «por un periodo de tres
+// años» y se publicó el 7 de diciembre: el plazo termina en diciembre de 2026.
+// Revisado el BOIB hasta el núm. 156 (5 de diciembre de 2026), la renovación no
+// se había publicado. Se mantiene «prohibida» porque el art. 3.2.a del Decreto
+// 63/1999 obliga a que exista una zona de veda y esta se ha renovado cada tres
+// años desde 2000 (la anterior es de 9 de diciembre de 2020); lo que no se
+// puede es callar que la resolución citada vence. Cuando salga la nueva:
+// sustituir NORMA_VEDA y la fuente, comprobar si la zona cambia de sitio y
+// quitar esta condición.
+const VEDA_A_PUNTO_DE_RENOVARSE =
+  'La resolución de 2023 se publicó el 7 de diciembre y su periodo de tres años termina en ' +
+  'diciembre de 2026. A 5 de diciembre de 2026 su renovación aún no se había publicado en el ' +
+  'BOIB: antes de pescar aquí, comprueba si ha salido una resolución nueva y si la zona sigue ' +
+  'en el mismo sitio.';
+
 const NORMAS = [NORMA_CREACION, NORMA_41_2015, NORMA_ESTANY];
 
 const AUTORIZACION_EMBARCACION = permiso({
@@ -249,10 +264,10 @@ export default [
     nombreCorto: 'Freus — zona de veda de pesca recreativa',
     resumen:
       'Zona vedada a la pesca recreativa, tanto desde tierra como desde embarcación. La crea una ' +
-      'resolución trienal renovada desde el año 2000; la vigente es de 4 de diciembre de 2023. No ' +
-      'afecta al buceo.',
+      'resolución trienal renovada desde el año 2000; la última publicada es de 4 de diciembre de ' +
+      '2023 y su periodo de tres años termina en diciembre de 2026. No afecta al buceo.',
     normas: [NORMA_CREACION, NORMA_VEDA, NORMA_41_2015],
-    ultimaRevision: '2026-08-15',
+    ultimaRevision: '2026-12-07',
     actividades: {
       pescaDesdeCosta: {
         status: 'prohibited',
@@ -260,6 +275,7 @@ export default [
           'La Resolución de 4 de diciembre de 2023 declara esta zona vedada «para la pesca recreativa ' +
           'desde tierra o desde embarcación» por un periodo de tres años.',
         conditions: [
+          VEDA_A_PUNTO_DE_RENOVARSE,
           'La veda es trienal y se renueva: el art. 3.2.a del Decreto 63/1999 obliga a que cubra al ' +
             'menos el 35 % del perímetro o de la superficie de la reserva, así que la zona puede ' +
             'cambiar de sitio en la siguiente resolución.',
@@ -272,6 +288,7 @@ export default [
           'La Resolución de 4 de diciembre de 2023 declara esta zona vedada «para la pesca recreativa ' +
           'desde tierra o desde embarcación» por un periodo de tres años.',
         conditions: [
+          VEDA_A_PUNTO_DE_RENOVARSE,
           'La veda es trienal y se renueva: el art. 3.2.a del Decreto 63/1999 obliga a que cubra al ' +
             'menos el 35 % del perímetro o de la superficie de la reserva, así que la zona puede ' +
             'cambiar de sitio en la siguiente resolución.',

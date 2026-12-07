@@ -687,8 +687,10 @@ export default {
     'BOIB núm. 144, de 17 de novembre de 2018. Art. 2 (prohibicions i excepcions taxades), art. 4 (pesca recreativa). Modificat pel Decret 15/2022',
   'BOIB núm. 157, de 15 de diciembre de 2018. Art. 2 (reserva integral de la Llosa des Figueral), art. 3 (prohibiciones y fondeo), art. 5 (pesca recreativa) y art. 6.2 (remisión a los planes de gestión de los LIC)':
     'BOIB núm. 157, de 15 de desembre de 2018. Art. 2 (reserva integral de la Llosa des Figueral), art. 3 (prohibicions i fondeig), art. 5 (pesca recreativa) i art. 6.2 (remissió als plans de gestió dels LIC)',
-  'BOIB núm. 166, de 7 de diciembre de 2023. Veda de tres años para la pesca recreativa desde tierra o desde embarcación':
-    'BOIB núm. 166, de 7 de desembre de 2023. Veda de tres anys per a la pesca recreativa des de terra o des d’embarcació',
+  'BOIB núm. 166, de 7 de diciembre de 2023. Veda de tres años para la pesca recreativa desde tierra o desde embarcación (resuelve 1): el plazo termina en diciembre de 2026. Sustituye a la de 9 de diciembre de 2020. Revisado el BOIB hasta el núm. 156, de 5 de diciembre de 2026, sin que se hubiera publicado la renovación':
+    'BOIB núm. 166, de 7 de desembre de 2023. Veda de tres anys per a la pesca recreativa des de terra o des d’embarcació (resol 1): el termini acaba el desembre de 2026. Substitueix la de 9 de desembre de 2020. Revisat el BOIB fins al núm. 156, de 5 de desembre de 2026, sense que se n’hagués publicat la renovació',
+  'BOIB núm. 109, de 1 de septiembre de 2026; en vigor el día siguiente. Disposición final tercera: nueva redacción del apartado 2 del anexo 3 del Decreto 26/2025 (buceo colectivo en el Toro). Mantiene los máximos de 12 submarinistas por punto y visita y de 48 a la vez en el entorno inmediato del islote (boyas 3 a 6), remite a una orden el número de inmersiones y de turnos y permite que un centro que ocupe dos boyas de un mismo turno embarque y desembarque en cualquiera de las dos, hasta 24 personas':
+    'BOIB núm. 109, d’1 de setembre de 2026; en vigor l’endemà. Disposició final tercera: nova redacció de l’apartat 2 de l’annex 3 del Decret 26/2025 (busseig col·lectiu al Toro). Manté els màxims de 12 submarinistes per punt i visita i de 48 alhora a l’entorn immediat de l’illot (boies 3 a 6), remet a una ordre el nombre d’immersions i de torns i permet que un centre que ocupi dues boies d’un mateix torn embarqui i desembarqui a qualsevol de les dues, fins a 24 persones',
   'BOIB núm. 170, de 16 de desembre de 2023. Art. 2 (relación de espacios con ámbito marino), art. 3 (pesca profesional), art. 4 (pesca recreativa de superficie y marisqueo) y art. 5 (pesca recreativa submarina)':
     'BOIB núm. 170, de 16 de desembre de 2023. Art. 2 (relació d’espais amb àmbit marí), art. 3 (pesca professional), art. 4 (pesca recreativa de superfície i marisqueig) i art. 5 (pesca recreativa submarina)',
   'BOIB núm. 25, de 20 de febrero de 2024. Prórroga trienal de la veda establecida por primera vez en 2009, al amparo del art. 4.2 de la Orden de 15 de junio de 1999':
@@ -1267,6 +1269,8 @@ export default {
     'Els clubs o centres que ofereixin l’activitat s’han d’acreditar davant l’organisme gestor dels espais naturals protegits.',
   'Máximo 12 submarinistas por punto y visita, y nunca más de 48 personas buceando a la vez en el entorno inmediato del islote (boyas 3, 4, 5 y 6).':
     'Màxim 12 submarinistes per punt i visita, i mai més de 48 persones bussejant alhora a l’entorn immediat de l’illot (boies 3, 4, 5 i 6).',
+  'Un centro de buceo que ocupe dos boyas en un mismo turno puede embarcar y desembarcar a sus submarinistas en cualquiera de las dos, hasta un máximo de 24 personas (anexo 3.2, en la redacción del Decreto 30/2026).':
+    'Un centre de busseig que ocupi dues boies en un mateix torn pot embarcar i desembarcar els seus submarinistes a qualsevol de les dues, fins a un màxim de 24 persones (annex 3.2, en la redacció del Decret 30/2026).',
   'Máximo 12 submarinistas por punto y visita, y nunca más de 48 personas buceando a la vez en la zona.':
     'Màxim 12 submarinistes per punt i visita, i mai més de 48 persones bussejant alhora a la zona.',
   'Máximo 15 buceadores por grupo, salvo que el órgano gestor lo eleve por motivos de conservación.':
@@ -1669,8 +1673,10 @@ export default {
     'Zona vedada a la pesca recreativa dins la reserva del Migjorn, creada per Resolució de 19/02/2009 i prorrogada per 5 anys el 2024. La veda abasta tant la pesca des de terra com des d’embarcació; no afecta el busseig.',
   'Zona vedada a la pesca recreativa desde tierra y desde embarcación, unas 1.249 ha. Se estableció por primera vez en 2009 y se prorroga cada tres años; la resolución vigente es de 16 de febrero de 2024. No afecta al buceo.':
     'Zona vedada a la pesca recreativa des de terra i des d’embarcació, unes 1.249 ha. Es va establir per primera vegada el 2009 i es prorroga cada tres anys; la resolució vigent és de 16 de febrer de 2024. No afecta el busseig.',
-  'Zona vedada a la pesca recreativa, tanto desde tierra como desde embarcación. La crea una resolución trienal renovada desde el año 2000; la vigente es de 4 de diciembre de 2023. No afecta al buceo.':
-    'Zona vedada a la pesca recreativa, tant des de terra com des d’embarcació. La crea una resolució triennal renovada des de l’any 2000; la vigent és de 4 de desembre de 2023. No afecta el busseig.',
+  'Zona vedada a la pesca recreativa, tanto desde tierra como desde embarcación. La crea una resolución trienal renovada desde el año 2000; la última publicada es de 4 de diciembre de 2023 y su periodo de tres años termina en diciembre de 2026. No afecta al buceo.':
+    'Zona vedada a la pesca recreativa, tant des de terra com des d’embarcació. La crea una resolució triennal renovada des de l’any 2000; la darrera publicada és de 4 de desembre de 2023 i el seu període de tres anys acaba el desembre de 2026. No afecta el busseig.',
+  'La resolución de 2023 se publicó el 7 de diciembre y su periodo de tres años termina en diciembre de 2026. A 5 de diciembre de 2026 su renovación aún no se había publicado en el BOIB: antes de pescar aquí, comprueba si ha salido una resolución nueva y si la zona sigue en el mismo sitio.':
+    'La resolució de 2023 es va publicar el 7 de desembre i el seu període de tres anys acaba el desembre de 2026. A 5 de desembre de 2026 la renovació encara no s’havia publicat al BOIB: abans de pescar aquí, comprova si n’ha sortit una resolució nova i si la zona continua al mateix lloc.',
 
   // -- Espais Natura 2000 restants -------------------------------------------
   'ZEC costera de la costa este, dentro del Pla de Gestió de la costa est de Menorca.':
